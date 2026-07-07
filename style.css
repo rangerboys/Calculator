@@ -1,0 +1,152 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: #0f172a;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden;
+    color: #f3f4f6;
+}
+
+/* Calculator Card container */
+.calculator {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 
+                0 8px 10px -6px rgba(0, 0, 0, 0.4);
+    width: 350px;
+    max-width: 90vw;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Header design */
+.calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4px;
+}
+
+.calc-logo {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #94a3b8;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.calc-status {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f97316;
+}
+
+/* Display Input Box */
+#display {
+    width: 100%;
+    height: 72px;
+    font-size: 32px;
+    font-weight: 600;
+    text-align: right;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+    outline: none;
+    letter-spacing: 0.5px;
+}
+
+/* Buttons Grid Layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Key Base styling */
+.btn {
+    height: 60px;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    background: #334155;
+    color: #f3f4f6;
+    border-radius: 12px;
+    font-family: 'Outfit', sans-serif;
+    transition: background 0.15s ease, transform 0.05s ease;
+    outline: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.btn:hover {
+    background: #475569;
+}
+
+.btn:active {
+    transform: scale(0.96);
+    background: #475569;
+}
+
+/* Operator Keys */
+.btn-op {
+    background: #f97316;
+    color: #ffffff;
+}
+
+.btn-op:hover {
+    background: #ea580c;
+}
+
+.btn-op:active {
+    background: #c2410c;
+}
+
+/* Clear & Backspace keys */
+.btn-clear, .btn-delete {
+    background: #64748b;
+    color: #ffffff;
+}
+
+.btn-clear:hover, .btn-delete:hover {
+    background: #475569;
+}
+
+.btn-clear:active, .btn-delete:active {
+    background: #334155;
+}
+
+/* Zero button span */
+.btn-zero {
+    grid-column: span 2;
+}
+
+/* Equal button vertical span */
+.btn-equal {
+    grid-row: span 2;
+    height: 100%;
+    background: #f97316;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-equal:hover {
+    background: #ea580c;
+}
+
+.btn-equal:active {
+    background: #c2410c;
+}
